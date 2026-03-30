@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/R1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorErrorContainer"
+    tools:context=".Register">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/r1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/r1"
+        android:textColor="#C95050"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <!-- Full Name -->
+    <EditText
+        android:id="@+id/r2"
+        android:layout_width="0dp"
+        android:layout_height="47dp"
+        android:hint="@string/r2"
+        android:inputType="textPersonName"
+        android:ems="10"
+        app:layout_constraintTop_toBottomOf="@id/r1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/r3"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="@string/r3"
+        android:inputType="textEmailAddress"
+        android:ems="10"
+        app:layout_constraintTop_toBottomOf="@id/r2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/r4"
+        android:layout_width="0dp"
+        android:layout_height="49dp"
+        android:hint="@string/r4"
+        android:inputType="textPassword"
+        android:ems="10"
+        app:layout_constraintTop_toBottomOf="@id/r3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Confirm Password -->
+    <EditText
+        android:id="@+id/r5"
+        android:layout_width="0dp"
+        android:layout_height="47dp"
+        android:hint="@string/r5"
+        android:inputType="textPassword"
+        android:ems="10"
+        app:layout_constraintTop_toBottomOf="@id/r4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Register Button -->
+    <Button
+        android:id="@+id/r6_btn"
+        android:layout_width="0dp"
+        android:layout_height="49dp"
+        android:text="@string/r6_btn"
+        android:backgroundTint="#09A00F"
+        app:layout_constraintTop_toBottomOf="@id/r5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

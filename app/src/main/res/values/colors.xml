@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#FF7043</color> <!-- Warm Orange -->
+    <color name="secondaryColor">#FFF3E0</color> <!-- Light Cream -->
+    <color name="accentColor">#66BB6A</color> <!-- Fresh Green -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="surface_color">#FFFFFF</color>
+
+</resources>

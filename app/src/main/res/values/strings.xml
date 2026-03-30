@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">labexam2</string>
+    <!-- w1 -->
+    <string name="textView">Home Treats</string>
+    <string name="w1">Please wait for a moment</string>
+    <!-- w2 -->
+    <string name="w2">Fresh, healthy meals made at home. Skip the hassle, enjoy home-cooked goodness!</string>
+    <!-- w3 -->
+    <string name="w3">Homemade, healthy meals just for you. Skip the wait and enjoy home-cooked flavors!</string>
+    <!-- w4 -->
+    <string name="b1">Get Started</string>
+    <!-- login -->
+    <string name="L1">Login Here</string>
+    <string name="L2">Username</string>
+    <string name="L3">Password</string>
+    <string name="L4">Login</string>
+    <string name="L5">Don\'t have an account? Sign up</string>
+
+    <!-- r1 -->
+    <string name="r1">Create Your Account</string>
+    <string name="r2">Username</string>
+    <string name="r3">Email</string>
+    <string name="r4">Password</string>
+    <string name="r5">Confirm Password</string>
+    <string name="r6_btn">Register</string>
+
+
+
+    <string name="menu_title">Homemade Specials</string>
+
+    <string name="food1_name">Chicken Curry &amp; Rice</string>
+    <string name="food1_desc">Fresh homemade curry with rice</string>
+    <string name="food1_price">LKR 450</string>
+
+    <string name="food2_name">Veg Fried Rice</string>
+    <string name="food2_desc">Fried rice with fresh vegetables</string>
+    <string name="food2_price">LKR 300</string>
+
+    <string name="food3_name">Dosa with Chutney</string>
+    <string name="food3_desc">Crispy dosa served with coconut chutney</string>
+    <string name="food3_price">LKR 250</string>
+
+    <string name="food4_name">Idli &amp; Sambar</string>
+    <string name="food4_desc">Soft idlis with hot sambar</string>
+    <string name="food4_price">LKR 200</string>
+
+    <string name="food5_name">Mutton Biryani</string>
+    <string name="food5_desc">Spicy mutton biryani with raita</string>
+    <string name="food5_price">LKR 600</string>
+
+    <string name="add_to_cart">Add to Cart</string>
+
+    <!-- Order History -->
+    <string name="order_history_title">Order History</string>
+
+    <!-- Order 1 -->
+    <string name="order1_name">Chicken Curry &amp; Rice</string>
+    <string name="order1_date">Ordered on: 25 Aug 2025</string>
+    <string name="order1_price">Price: LKR 450</string>
+
+    <!-- Order 2 -->
+    <string name="order2_name">Vegetable Fried Rice</string>
+    <string name="order2_date">Ordered on: 22 Aug 2025</string>
+    <string name="order2_price">Price: LKR 400</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">My Favorites</string>
+
+    <!-- Favorite 1 -->
+    <string name="fav1_name">Egg Kottu</string>
+    <string name="fav1_price">Price: LKR 350</string>
+
+    <!-- Favorite 2 -->
+    <string name="fav2_name">Chicken Biriyani</string>
+    <string name="fav2_price">Price: LKR 550</string>
+
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="sample_username">Vaishu Sutharsan</string>
+    <string name="sample_email">vaishusutharsan13@gmail.com</string>
+    <string name="my_orders">My Orders</string>
+    <string name="favorites">Favorites</string>
+    <string name="contact_support">Contact Support</string>
+    <string name="logout">Log Out</string>
+
+    <!-- home -->
+
+    <string name="home_title">Home Treats</string>
+    <string name="home_subtitle">Fresh, healthy meals made at home. Skip the hassle, enjoy home-cooked goodness!</string>
+    <string name="about_us_title">About Us</string>
+    <string name="about_us_desc">Home Treats provides delicious homemade meals prepared with love and fresh ingredients. Enjoy convenient, healthy, home-cooked flavors every day!</string>
+
+
+    <!--navication bar -->
+
+    <string name="nav_home">Home</string>
+    <string name="nav_cart">Menu</string>
+    <string name="nav_profile">Profile</string>
+
+
+
+    <!-- Checkout -->
+    <string name="c1">Checkout</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="sample_order">1 x Chicken Curry &amp; Rice = LKR 450</string>
+    <string name="delivery_address">Delivery Address</string>
+    <string name="payment_cod">Cash on Delivery</string>
+    <string name="payment_card">Credit/Debit Card</string>
+    <string name="place_order">Place Order</string>
+
+</resources>

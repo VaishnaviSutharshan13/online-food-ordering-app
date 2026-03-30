@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/login"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorErrorContainer">
+
+    <!-- Title TextView -->
+    <TextView
+        android:id="@+id/L1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/L1"
+        android:textColor="#C95050"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="100dp"/>
+
+    <!-- Username EditText -->
+    <EditText
+        android:id="@+id/L2"
+        android:layout_width="0dp"
+        android:layout_height="53dp"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="@string/L2"
+        app:layout_constraintTop_toBottomOf="@id/L1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Password EditText -->
+    <EditText
+        android:id="@+id/L3"
+        android:layout_width="0dp"
+        android:layout_height="53dp"
+        android:ems="10"
+        android:inputType="textPassword"
+        android:hint="@string/L3"
+        app:layout_constraintTop_toBottomOf="@id/L2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/L4"
+        android:layout_width="0dp"
+        android:layout_height="43dp"
+        android:backgroundTint="#09A00F"
+        android:text="@string/L4"
+        app:layout_constraintTop_toBottomOf="@id/L3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <!-- Additional TextView -->
+    <TextView
+        android:id="@+id/L5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/L5"
+        app:layout_constraintTop_toBottomOf="@id/L4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
